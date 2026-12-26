@@ -1,0 +1,18 @@
+.app{
+    padding: 30px;
+    background: #f1f5f9;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.app h1{
+    text-align: center;
+}
+
+.products{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
